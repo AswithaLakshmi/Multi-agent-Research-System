@@ -390,11 +390,11 @@ Potential enhancements include:
 
 ## 👩‍💻 Author
 
-**YOUR NAME**
+**Lakshmi Aswitha**
 
 AI/ML Enthusiast | Python | Machine Learning | Generative AI
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: (https://github.com/AswithaLakshmi)
 
 ---
 
